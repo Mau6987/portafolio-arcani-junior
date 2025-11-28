@@ -1,0 +1,90 @@
+[00:00:01.635] Server  LOG      ✓ Ready in 1030ms
+[00:00:04.720] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:04.909] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:04.910] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:04.910] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#contact color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#contact","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764292974056}
+[00:01:39.319] Server  LOG      ✓ Compiled in 26ms
+[00:07:16.649] Server  LOG      ✓ Compiled in 24ms
+[00:07:21.146] Server  LOG      ✓ Compiled in 24ms
+[00:08:24.011] Server  LOG      ✓ Compiled in 114ms
+[00:08:38.491] Server  LOG      ✓ Compiled in 54ms
+[00:08:38.599] Browser ERROR   ./components/profile-sidebar.tsx:93:15
+Parsing ecmascript source code failed
+  91 |           >
+  92 |           
+> 93 |         </div>
+     |               ^
+> 94 |       </motion.div>
+     | ^^^^^^^
+  95 |
+  96 |       {/* Contacto */}
+  97 |       <motion.ul variants={container} className="space-y-4">
+
+Expected '</', got 'jsx text (
+      )'
+
+Import trace:
+  Server Component:
+    ./components/profile-sidebar.tsx
+    ./app/page.tsx
+[00:09:46.334] Server  LOG      ✓ Compiled in 45ms
+[00:09:56.028] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:56.232] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:56.232] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:09:56.232] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#projects color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#projects","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764293565379}
+[00:13:58.632] Server  LOG      ✓ Compiled in 23ms
+[00:14:21.452] Server  LOG      ✓ Compiled in 23ms
+[00:14:37.425] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:37.593] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:37.593] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:37.593] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/#contact color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/#contact","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764293846738}
+[00:23:03.724] Browser ERROR   In HTML, %s cannot be a descendant of <%s>.
+This will cause a hydration error.%s <a> a 
+
+  ...
+    <RedirectErrorBoundary router={{...}}>
+      <InnerLayoutRouter url="/#contact" tree={[...]} params={{}} cacheNode={{lazyData:null, ...}} segmentPath={[...]} ...>
+        <SegmentViewNode type="page" pagePath="page.tsx">
+          <SegmentTrieNode>
+          <Home>
+            <div className="min-h-scre...">
+              <Header>
+              <main className="container ...">
+                <div>
+                <ProjectsSection>
+                  <section ref={{...}} id="projects" className="mt-8">
+                    <div>
+                    <motion.div className="grid grid-..." variants={{hidden:{}, ...}} initial="hidden" animate="show">
+                      <div className="grid grid-..." style={{}} ref={function useMotionRef.useCallback}>
+                        <motion.article variants={{hidden:{...}, ...}} className="relative g...">
+                          <article className="relative g..." style={{opacity:0, ...}} ...>
+>                           <a
+>                             href="https://sispinos-wine.vercel.app/"
+>                             target="_blank"
+>                             rel="noopener noreferrer"
+>                             className="block bg-[#252525] rounded-lg p-6 hover:bg-[#2a2a2a] transition-all duration-..."
+>                           >
+                              <div className="flex items...">
+                                <FolderGit2>
+                                <div className="flex gap-2">
+>                                 <a
+>                                   href="https://github.com/Mau6987/SISPINOS"
+>                                   target="_blank"
+>                                   rel="noopener noreferrer"
+>                                   aria-label="Ver repositorio de Sistema de Seguimiento de Deudas"
+>                                   title="Repositorio en GitHub"
+>                                   onClick={function onClick}
+>                                   className="p-2 rounded hover:bg-black/20 transition-colors"
+>                                 >
+                                  ...
+                              ...
+                        ...
+                ...
+              ...
+        ...
+      ...
+
+[00:23:03.724] Browser ERROR   <%s> cannot contain a nested %s.
+See this log for the ancestor stack trace. a <a>
+[00:24:15.942] Server  LOG      ✓ Compiled in 44ms
+[00:25:03.352] Server  LOG      ✓ Compiled in 35ms
